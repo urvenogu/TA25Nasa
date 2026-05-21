@@ -1,6 +1,4 @@
-import { getSecretKey } from "./utils.js";
-
-const API_KEY = await getSecretKey();
+const API_KEY = import.meta.env.VITE_NASA_API_KEY;
 const params = {
     date: ''
 };

@@ -1,2 +1,5 @@
 *.txt
 .idea
+.env
+node_modules
+dist
